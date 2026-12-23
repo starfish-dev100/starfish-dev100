@@ -10,7 +10,7 @@
 
 ## 🧭 About Me
 
-I'm **Starfish** (`starfish-dev100`) — a principal-level engineer who treats software as **systems**, not slide decks. I ship full-stack products, harden them on AWS/Azure/GCP, and make AI features **observable** (evals, retrieval, inference paths you can debug at 2 a.m.).
+I'm **Starfish** (`starfish-dev100`), a **Principal Full Stack & AI Engineer** who treats software as **systems**, not slide decks. I ship full-stack products, harden them on AWS/Azure/GCP, and make AI features **observable** (evals, retrieval, inference paths you can debug at 2 a.m.).
 
 What that looks like day to day:
 
