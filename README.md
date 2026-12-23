@@ -78,6 +78,17 @@ If you care about **reliability over hype**, we'll get along.
 ![vector search](https://img.shields.io/badge/-Vector%20search-304F72?style=flat-square)
 ![MLOps](https://img.shields.io/badge/-MLOps-4338CA?style=flat-square)
 
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="72" alt="Pull Shark" />
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="72" alt="Pair Extraordinaire" />
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="72" alt="Quickdraw" />
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="72" alt="YOLO" />
+</p>
+
+<p align="center"><sub>Live badges on the <a href="https://github.com/starfish-dev100?tab=achievements">Achievements</a> tab · enable <b>Include private contributions</b> if some repos are private</sub></p>
+
 ## 📊 GitHub Stats
 
 <div align="center">
