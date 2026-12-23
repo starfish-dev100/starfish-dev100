@@ -1,19 +1,19 @@
-# Hi there, I'm starfish-dev100! 👋
-
-<h3 align="center">Principal Full Stack & AI Engineer</h3>
+# Hi there, I'm Starfish! (Nickname~ 😉) 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=440&lines=Learn%2C+Lead%2C+Ship;Full-stack+%2B+Cloud+%2B+AI;Building+reliable+systems" alt="Typing intro" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Tech+Enthusiast" alt="Tech Enthusiast" />
 </p>
+
+<p align="center"><i>Principal Full Stack & AI Engineer</i></p>
 
 ## 🚀 About Me
 
-I'm a principal-level engineer who loves shipping production web platforms, cloud-native services, and practical AI systems. I work across the stack—from polished UIs and APIs to data pipelines, evaluations, and MLOps-ready deployments.
+I'm a passionate developer who loves creating innovative solutions and learning new technologies. I enjoy working on both frontend and backend projects, always striving to write clean, efficient code—and shipping cloud and AI systems that hold up in production.
 
-- 🌱 Constantly exploring modern stacks, platform patterns, and applied LLM tooling
-- 👯 Open to collaborating on meaningful products, labs, and open-source utilities
-- 💬 Ask me about React/Vue/Node, Python, Azure/AWS, RAG, or system design
-- ⚡ Fun fact: My commits span more stacks than a DevOps dashboard has pods 😄
+- 🌱 I'm constantly learning and exploring new technologies
+- 👯 I'm looking to collaborate on open source projects
+- 💬 Ask me about web/mobile development, programming, or tech in general
+- ⚡ Fun fact: I can say "Thank you!" in 10 languages 😁
 
 ## 🛠️ Tech Stack
 
@@ -74,18 +74,18 @@ I'm a principal-level engineer who loves shipping production web platforms, clou
 
 ## 📊 GitHub Stats
 
-![starfish-dev100's Stats](https://github-readme-stats.vercel.app/api?username=starfish-dev100&theme=radical&show_icons=true&hide_border=true&count_private=true)
+![starfish-dev100's Stats](https://github-readme-stats-ten-olive-12.vercel.app/api?username=starfish-dev100&theme=radical&show_icons=true&hide_border=true&count_private=true)
 
 ![starfish-dev100's Streak](https://github-readme-streak-stats.herokuapp.com/?user=starfish-dev100&theme=radical&hide_border=true)
 
-![starfish-dev100's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=starfish-dev100&theme=radical&show_icons=true&hide_border=true&layout=compact&count_private=true)
+![starfish-dev100's Top Languages](https://github-readme-stats-ten-olive-12.vercel.app/api/top-langs/?username=starfish-dev100&theme=radical&show_icons=true&hide_border=true&layout=compact&count_private=true)
 
 ## 🎯 Current Focus
 
-- 🔥 Shipping full-stack product features with strong DX and observability
-- ☁️ Azure/AWS, Kubernetes, and Terraform for platform workloads
-- 🤖 LLMs, RAG, eval harnesses, and inference APIs in production
-- 📦 Curating hands-on labs in [`portfolio-labs`](https://github.com/starfish-dev100/portfolio-labs)
+- 🔥 Building scalable web applications
+- 🚀 Exploring cloud-native technologies
+- 🤖 Learning about AI/ML integration
+- 🌐 Contributing to open source projects
 
 ## 📫 Let's Connect!
 
@@ -93,20 +93,19 @@ I'm a principal-level engineer who loves shipping production web platforms, clou
   <a href="https://github.com/starfish-dev100">
     <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="mailto:whitehair.rkfj@gmail.com">
+    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-## 💡 Quote of the Day
+## 💡 A Quote of Day
 
 <p align="center">
-  <i>"Good systems are obvious in hindsight and boring in production."</i>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
 </p>
 
 ---
 
-<p align="center">
-  <b>Thanks for visiting! 😊</b>
-</p>
+<p align="center"><b>Thanks for visiting! 😊</b></p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=starfish-dev100&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+<p align="center"><i>"Code is like humor. When you have to explain it, it's bad."</i> – Cory House</p>
