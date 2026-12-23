@@ -81,13 +81,10 @@ If you care about **reliability over hype**, we'll get along.
 ## 🏆 Achievements
 
 <p align="center">
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="72" alt="Pull Shark" />
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="72" alt="Pair Extraordinaire" />
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="72" alt="Quickdraw" />
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="72" alt="YOLO" />
+  <a href="https://github.com/starfish-dev100?tab=achievements"><strong>View earned badges on my profile sidebar →</strong></a>
 </p>
 
-<p align="center"><sub>Live badges on the <a href="https://github.com/starfish-dev100?tab=achievements">Achievements</a> tab · enable <b>Include private contributions</b> if some repos are private</sub></p>
+<p align="center"><sub>Only icons GitHub awards appear under <b>Achievements</b> on the left. This README does not mirror that list automatically — check the tab above for what is actually earned.</sub></p>
 
 ## 📊 GitHub Stats
 
