@@ -1,19 +1,25 @@
-# Hi there, I'm Starfish! (Nickname~ 😉) 👋
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Tech+Enthusiast" alt="Tech Enthusiast" />
-</p>
+# Hello — I'm Starfish 👋
 
-<p align="center"><i>Principal Full Stack & AI Engineer</i></p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=4000&pause=800&color=2F81F7&center=true&vCenter=true&width=520&lines=Principal+Full+Stack+%26+AI+Engineer;Web+%2B+Cloud+%2B+Production+AI;Learn%2C+Lead%2C+Ship" alt="Animated headline" />
 
-## 🚀 About Me
+<sub>☕ Calm APIs · sharp UIs · measurable AI outcomes</sub>
 
-I'm a passionate developer who loves creating innovative solutions and learning new technologies. I enjoy working on both frontend and backend projects, always striving to write clean, efficient code—and shipping cloud and AI systems that hold up in production.
+</div>
 
-- 🌱 I'm constantly learning and exploring new technologies
-- 👯 I'm looking to collaborate on open source projects
-- 💬 Ask me about web/mobile development, programming, or tech in general
-- ⚡ Fun fact: I can say "Thank you!" in 10 languages 😁
+## 🧭 About Me
+
+I'm **Starfish** (`starfish-dev100`) — a principal-level engineer who treats software as **systems**, not slide decks. I ship full-stack products, harden them on AWS/Azure/GCP, and make AI features **observable** (evals, retrieval, inference paths you can debug at 2 a.m.).
+
+What that looks like day to day:
+
+- 🏗️ **Product spine first** — domain models, API contracts, and UX that still make sense six months later
+- 🌊 **Platform habits** — containers, IaC, tracing/metrics, and deployments that roll forward without drama
+- 🧠 **Applied AI** — RAG, tool-calling, and eval harnesses tied to real user journeys, not demo notebooks
+- 📚 **Craft in the open** — hands-on labs live in [`portfolio-labs`](https://github.com/starfish-dev100/portfolio-labs); this profile repo is my long-form build journal
+
+If you care about **reliability over hype**, we'll get along.
 
 ## 🛠️ Tech Stack
 
@@ -74,38 +80,47 @@ I'm a passionate developer who loves creating innovative solutions and learning 
 
 ## 📊 GitHub Stats
 
-![starfish-dev100's Stats](https://github-readme-stats-ten-olive-12.vercel.app/api?username=starfish-dev100&theme=radical&show_icons=true&hide_border=true&count_private=true)
+<div align="center">
 
-![starfish-dev100's Streak](https://github-readme-streak-stats.herokuapp.com/?user=starfish-dev100&theme=radical&hide_border=true)
+![starfish-dev100's Stats](https://github-readme-stats.vercel.app/api?username=starfish-dev100&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
 
-![starfish-dev100's Top Languages](https://github-readme-stats-ten-olive-12.vercel.app/api/top-langs/?username=starfish-dev100&theme=radical&show_icons=true&hide_border=true&layout=compact&count_private=true)
+![starfish-dev100's Streak](https://github-readme-streak-stats.herokuapp.com/?user=starfish-dev100&theme=tokyonight&hide_border=true)
 
-## 🎯 Current Focus
+![starfish-dev100's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=starfish-dev100&theme=tokyonight&show_icons=true&hide_border=true&layout=compact&count_private=true)
 
-- 🔥 Building scalable web applications
-- 🚀 Exploring cloud-native technologies
-- 🤖 Learning about AI/ML integration
-- 🌐 Contributing to open source projects
+</div>
 
-## 📫 Let's Connect!
+## 🎯 Working on Now
+
+| Area | What I'm pushing |
+|------|------------------|
+| **Product** | Multi-stack SaaS shells, realtime UX, and APIs worth documenting |
+| **Platform** | Kubernetes/GitOps patterns, safer deploys, and cost-aware cloud layouts |
+| **AI** | Retrieval quality, regression evals, and inference endpoints with SLOs |
+| **Meta** | Expanding [`portfolio-labs`](https://github.com/starfish-dev100/portfolio-labs) with small, honest examples |
+
+## 📫 Connect
 
 <p align="center">
   <a href="https://github.com/starfish-dev100">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:whitehair.rkfj@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-
-## 💡 A Quote of Day
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
+  <a href="https://github.com/starfish-dev100/portfolio-labs">
+    <img src="https://img.shields.io/badge/Portfolio_Labs-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="portfolio-labs" />
+  </a>
 </p>
 
 ---
 
-<p align="center"><b>Thanks for visiting! 😊</b></p>
+<div align="center">
 
-<p align="center"><i>"Code is like humor. When you have to explain it, it's bad."</i> – Cory House</p>
+**Glad you stopped by.**
+
+*"Ship the boring parts well — that's what makes the magic trustworthy."* — **Starfish**
+
+<img src="https://komarev.com/ghpvc/?username=starfish-dev100&label=Profile+views&color=2F81F7&style=flat" alt="Profile views" />
+
+</div>
