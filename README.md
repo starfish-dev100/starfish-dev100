@@ -68,8 +68,8 @@ I'm a principal-level engineer who loves shipping production web platforms, clou
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![RAG](https://img.shields.io/badge/-RAG%20pipelines-334155?style=flat-square)
-![Vector search](https://img.shields.io/badge/-Vector%20search-304F72?style=flat-square)
+![RAG pipelines](https://img.shields.io/badge/-RAG%20pipelines-334155?style=flat-square)
+![vector search](https://img.shields.io/badge/-Vector%20search-304F72?style=flat-square)
 ![MLOps](https://img.shields.io/badge/-MLOps-4338CA?style=flat-square)
 
 ## 📊 GitHub Stats
