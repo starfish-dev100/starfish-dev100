@@ -1,5 +1,0 @@
-# Task 63
-
-feat: build payment processing using Next.js
-
-Date: 2010-02-01
